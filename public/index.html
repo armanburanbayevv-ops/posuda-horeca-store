@@ -26,5 +26,57 @@ HoReC — заказ через WhatsApp</title>
 <footer><div class="brand footer-brand"><span class="brand-icon">✦</span><span>Супермаркет посуды<small>HoReCa · для дома и бизнеса</small></span></div><p>Заказы принимаются через WhatsApp</p><small>© <span id="year"></span> Супермаркет посуды</small></footer>
 <button id="cart-fab" class="cart-fab" type="button"><span>🛒</span> Корзина <b id="cart-count">0</b><strong id="cart-total">0 ₸</strong></button>
 <div id="cart-modal" class="modal" aria-hidden="true"><div class="drawer"><div class="drawer-head"><div><span class="eyebrow">ВАШ ВЫБОР</span><h2>Корзина</h2></div><button id="close-cart" class="icon-btn" aria-label="Закрыть">×</button></div><div id="cart-items" class="cart-items"></div><div class="cart-bottom"><div class="total-line"><span>Итого</span><strong id="modal-total">0 ₸</strong></div><form id="checkout"><label>Ваше имя<input name="name" required maxlength="80" placeholder="Как к вам обращаться?"></label><label>Адрес доставки<input name="address" required maxlength="250" placeholder="Город, улица, дом"></label><button class="checkout-btn" type="submit">Заказать в WhatsApp <span>↗</span></button><small>После нажатия откроется WhatsApp с готовым заказом. Оплата на сайте не производится.</small></form></div></div></div>
-<script src="/app.js"></script>
+
+<div id="customer-modal" class="modal" aria-hidden="true">
+  <div class="drawer">
+    <div class="drawer-head">
+      <div>
+        <span class="eyebrow">ВАШ АККАУНТ</span>
+        <h2>Личный кабинет</h2>
+      </div>
+      <button id="customer-close" class="icon-btn" type="button">×</button>
+    </div>
+
+    <div id="customer-auth">
+      <div id="customer-login-form">
+        <h3>Войти</h3>
+        <form id="login-form">
+          <label>Номер телефона
+            <input name="phone" type="tel" required placeholder="+7 777 123 45 67">
+          </label>
+          <label>Пароль
+            <input name="password" type="password" required minlength="8">
+          </label>
+          <button class="checkout-btn" type="submit">Войти</button>
+        </form>
+        <p>Нет аккаунта? <button id="show-register" type="button">Зарегистрироваться</button></p>
+      </div>
+
+      <div id="customer-register-form" hidden>
+        <h3>Регистрация</h3>
+        <form id="register-form">
+          <label>Номер телефона
+            <input name="phone" type="tel" required placeholder="+7 777 123 45 67">
+          </label>
+          <label>Придумайте пароль
+            <input name="password" type="password" required minlength="8" placeholder="Минимум 8 символов">
+          </label>
+          <button class="checkout-btn" type="submit">Создать аккаунт</button>
+        </form>
+        <p>Уже есть аккаунт? <button id="show-login" type="button">Войти</button></p>
+      </div>
+    </div>
+
+    <div id="customer-account" hidden>
+      <p>Вы вошли в личный кабинет.</p>
+      <h3>История заказов</h3>
+      <div id="customer-orders"></div>
+      <button id="customer-logout" class="secondary-btn" type="button">Выйти</button>
+    </div>
+
+    <p id="customer-message" role="status"></p>
+  </div>
+</div>
+
+ <script src="/app.js"></script>
 </body></html>
