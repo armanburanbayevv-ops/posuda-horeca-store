@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Интернет-магазин посуды — заказ через WhatsApp</title>
+<meta name="description" content="Посуда для дома: тарелки, сервизы, казаны, кастрюли, сковородки, кружки, бокалы. Заказ через WhatsApp.">
+<meta name="keywords" content="посуда, купить посуду, интернет магазин посуды, тарелки, сервизы, ложки, вилки, бокалы, стаканы, кружки, чашки, казаны, кастрюли, сковородки, блинницы, кухонные принадлежности, ыдыс дүкені">
+<meta property="og:type" content="website"><meta property="og:title" content="Супермаркет посуды / HoReCa">
+<meta property="og:description" content="Посуда для дома и HoReCa. Заказ через WhatsApp.">
+<meta property="og:locale" content="ru_RU">
+<meta name="theme-color" content="#16834a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="/"><span class="brand-icon">✦</span><span>Супермаркет посуды<small>HoReCa · для дома и бизнеса</small></span></a><a class="admin-link" href="/admin.html">Вход для администратора</a></header>
+<main>
+<section class="hero"><div><span class="eyebrow">КРАСИВАЯ ПОСУДА — КАЖДЫЙ ДЕНЬ</span><h1>Всё для кухни<br><em>в одном месте</em></h1><p>Посуда для дома, кафе и ресторанов. Выбирайте товары и оформляйте заказ прямо в WhatsApp.</p><a class="hero-btn" href="#catalog">Перейти в каталог <span>→</span></a></div><div class="hero-art"><div class="plate plate-one"></div><div class="plate plate-two"></div><div class="hero-label">КАЧЕСТВО<br><b>в деталях</b></div></div></section>
+<section class="catalog" id="catalog"><div class="section-head"><div><span class="eyebrow">НАШ АССОРТИМЕНТ</span><h2>Каталог товаров</h2></div><div class="search-wrap"><span>⌕</span><input id="search" placeholder="Найти товар..." aria-label="Поиск товаров"></div></div>
+<div id="categories" class="categories"></div><div id="products" class="products"><div class="loading">Загружаем каталог…</div></div><div id="empty" class="empty" hidden>По вашему запросу ничего не найдено.</div></section>
+</main>
+<footer><div class="brand footer-brand"><span class="brand-icon">✦</span><span>Супермаркет посуды<small>HoReCa · для дома и бизнеса</small></span></div><p>Заказы принимаются через WhatsApp</p><small>© <span id="year"></span> Супермаркет посуды</small></footer>
+<button id="cart-fab" class="cart-fab" type="button"><span>🛒</span> Корзина <b id="cart-count">0</b><strong id="cart-total">0 ₸</strong></button>
+<div id="cart-modal" class="modal" aria-hidden="true"><div class="drawer"><div class="drawer-head"><div><span class="eyebrow">ВАШ ВЫБОР</span><h2>Корзина</h2></div><button id="close-cart" class="icon-btn" aria-label="Закрыть">×</button></div><div id="cart-items" class="cart-items"></div><div class="cart-bottom"><div class="total-line"><span>Итого</span><strong id="modal-total">0 ₸</strong></div><form id="checkout"><label>Ваше имя<input name="name" required maxlength="80" placeholder="Как к вам обращаться?"></label><label>Адрес доставки<input name="address" required maxlength="250" placeholder="Город, улица, дом"></label><button class="checkout-btn" type="submit">Заказать в WhatsApp <span>↗</span></button><small>После нажатия откроется WhatsApp с готовым заказом. Оплата на сайте не производится.</small></form></div></div></div>
+<script src="/app.js"></script>
+</body></html>
