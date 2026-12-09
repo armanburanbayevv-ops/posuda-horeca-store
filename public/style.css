@@ -22,6 +22,72 @@
   padding: 6px;
 }
 
+
 .password-toggle:hover {
   opacity: 0.7;
+}
+/* POSUDA HORECA — жаңа жеке кабинет дизайны */
+.drawer:has(#customer-auth) {
+  background: linear-gradient(145deg, #10251d, #07130f) !important;
+  color: #ffffff;
+  border-left: 1px solid rgba(150, 220, 175, .3);
+}
+
+#customer-auth {
+  color: #fff;
+  padding: 28px 22px;
+}
+
+#customer-auth h2,
+#customer-auth h3 {
+  color: #fff;
+  font-size: 27px;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+#customer-auth label {
+  display: block;
+  color: #d5e8da;
+  margin: 15px 0;
+  font-size: 13px;
+}
+
+#customer-auth input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 16px;
+  border-radius: 30px;
+  border: 1px solid rgba(180, 230, 195, .35);
+  background: rgba(255,255,255,.08);
+  color: #fff;
+  outline: none;
+}
+
+#customer-auth input:focus {
+  border-color: #63d58b;
+  box-shadow: 0 0 12px rgba(70,210,125,.25);
+}
+
+#customer-auth input::placeholder {
+  color: #b5c9bb;
+}
+
+#customer-auth .checkout-btn {
+  width: 100%;
+  border-radius: 30px;
+  padding: 15px;
+  background: linear-gradient(90deg, #236b45, #45b875);
+  color: white;
+  font-weight: 800;
+  margin-top: 15px;
+}
+
+#customer-auth .password-toggle {
+  color: #8ce6a9;
+  z-index: 2;
+}
+
+#customer-auth button {
+  cursor: pointer;
 }
