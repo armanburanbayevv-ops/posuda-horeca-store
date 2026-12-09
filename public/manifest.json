@@ -1,0 +1,13 @@
+
+{
+  "name": "POSUDA HORECA",
+  "short_name": "POSUDA",
+  "description": "POSUDA HORECA интернет-дүкені",
+  "lang": "kk",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#16834a"
+}
