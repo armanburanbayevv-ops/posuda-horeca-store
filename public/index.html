@@ -14,8 +14,13 @@ HoReC — заказ через WhatsApp</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
-</head>
-<body>
+
+ <link rel="manifest" href="/manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="POSUDA">
+</head> 
+ <body>
 <header class="top">
  <button id="customer-open" class="admin-link" type="button">Личный кабинет</button> <a class="brand" href="/"><span class="brand-icon">✦</span><span>Супермаркет посуды<small>HoReCa · для дома и бизнеса</small></span></a><a class="admin-link" href="/admin.html">Вход для администратора</a></header>
 <main>
@@ -105,5 +110,15 @@ function togglePassword(id, button) {
   }
 }
 </script>
-</body> 
+
+ <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/service-worker.js")
+      .then(() => console.log("POSUDA HORECA App ready"))
+      .catch(error => console.error(error));
+  });
+}
+</script>
+ </body> 
 </html>
