@@ -45,7 +45,13 @@ HoReC — заказ через WhatsApp</title>
             <input name="phone" type="tel" required placeholder="+7 777 123 45 67">
           </label>
           <label>Пароль
-            <input name="password" type="password" required minlength="8">
+            <div class="password-wrap">
+  <input id="login-password" name="password" type="password"
+         minlength="8" required placeholder="Введите пароль">
+  <button type="button" class="password-toggle"
+          onclick="togglePassword('login-password', this)"
+          aria-label="Показать пароль">👁</button>
+</div>
           </label>
           <button class="checkout-btn" type="submit">Войти</button>
         </form>
@@ -59,7 +65,14 @@ HoReC — заказ через WhatsApp</title>
             <input name="phone" type="tel" required placeholder="+7 777 123 45 67">
           </label>
           <label>Придумайте пароль
-            <input name="password" type="password" required minlength="8" placeholder="Минимум 8 символов">
+<div class="password-wrap">
+  <input id="register-password" name="password"
+         type="password" required minlength="8"
+         placeholder="Минимум 8 символов">
+  <button type="button" class="password-toggle"
+          onclick="togglePassword('register-password', this)"
+          aria-label="Показать пароль">👁</button>
+</div>
           </label>
           <button class="checkout-btn" type="submit">Создать аккаунт</button>
         </form>
@@ -79,4 +92,18 @@ HoReC — заказ через WhatsApp</title>
 </div>
 
  <script src="/app.js"></script>
-</body></html>
+<script>
+function togglePassword(id, button) {
+  const input = document.getElementById(id);
+
+  if (input.type === "password") {
+    input.type = "text";
+    button.textContent = "🙈";
+  } else {
+    input.type = "password";
+    button.textContent = "👁";
+  }
+}
+</script>
+</body> 
+</html>
