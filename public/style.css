@@ -143,6 +143,28 @@
   cursor: pointer;
 }
 
+/* Тіркелу батырмасы */
+#customer-auth #show-register {
+  background: #edf6ee !important;
+  color: #287847 !important;
+  border: 1px solid #b9d9c0 !important;
+  border-radius: 30px !important;
+  padding: 11px 22px !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 12px rgba(40, 120, 71, 0.08);
+}
+
+#customer-auth #show-register:hover {
+  background: #2f8752 !important;
+  color: #ffffff !important;
+  border-color: #2f8752 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(40, 120, 71, 0.18);
+}
+
 #customer-auth button {
   cursor: pointer;
 }
