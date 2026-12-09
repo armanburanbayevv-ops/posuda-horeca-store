@@ -1,13 +1,22 @@
 
+
 {
-  "name": "POSUDA HORECA",
-  "short_name": "POSUDA",
-  "description": "POSUDA HORECA интернет-дүкені",
-  "lang": "kk",
+  "name": "Супермаркет посуды",
+  "short_name": "Посуда",
+  "description": "Интернет-магазин посуды",
+  "lang": "ru",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#ffffff",
-  "theme_color": "#16834a"
+  "theme_color": "#164b9a",
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }
